@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marvel's Iron Man: Legacy of Stark</title>
+<meta name="description" content="An open-world action game in development on Unreal Engine 5.9. Fly a living city right in your browser.">
+<meta name="theme-color" content="#0b1222">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marvel's Iron Man: Legacy of Stark">
+<meta property="og:description" content="An open-world action game in development on Unreal Engine 5.9.">
+<meta property="og:image" content="assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#cloud">Skip to content</a>
+<div class="stage" aria-hidden="true"><canvas id="world"></canvas><div class="shade"></div></div>
+
+<header class="bar">
+  <a class="mark" href="#top">Legacy of Stark</a>
+  <div class="bar-tools">
+    <button type="button" id="sound" aria-pressed="false">Sound off</button>
+    <button type="button" id="motion" aria-pressed="false">Pause motion</button>
+  </div>
+</header>
+
+<nav class="alt" aria-label="Altitude">
+  <ol>
+    <li><a href="#top">Sunrise</a></li>
+    <li><a href="#cloud">Cloud</a></li>
+    <li><a href="#city">Skyline</a></li>
+    <li><a href="#play">Rooftops</a></li>
+    <li><a href="#street">Street</a></li>
+  </ol>
+  <p class="alt-read" aria-hidden="true"><b id="feet">1,614</b> ft</p>
+</nav>
+
+<main>
+  <section class="hero" id="top" data-pose>
+    <h1>
+      <span class="h1-marvel">Marvel’s</span>
+      <span class="h1-main">Iron Man<span class="vh">:</span></span>
+      <span class="h1-sub">Legacy of Stark</span>
+    </h1>
+    <div class="hero-foot">
+      <p>An open-world action game in development on Unreal&nbsp;Engine&nbsp;5.9.</p>
+      <div class="acts" data-acts>
+        <button type="button" class="btn btn-main" data-fly>Fly the city</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="cloud" id="cloud" data-pose>
+    <div class="cloud-in">
+      <h2>A name this big is hard to live up to.</h2>
+      <p>Legacy of Stark hands you the suit, the workshop and a skyline that already knows who you are. What people remember afterwards is up to you.</p>
+    </div>
+  </section>
+
+  <section class="city" id="city" data-pose>
+    <div class="city-in">
+      <h2>Built to be flown through</h2>
+      <p>Skim an avenue at headlight height. Climb the glass. Break out above the cloud into sunlight. It is one city, from the pavement to the sky.</p>
+      <button type="button" class="btn btn-main" data-fly>Take the controls</button>
+      <p class="note">This runs live in your browser. It is a mood piece made for this site, not game footage.</p>
+    </div>
+  </section>
+
+  <section class="play" id="play" data-pose>
+    <h2 class="vh">What you do</h2>
+    <dl class="verbs">
+      <div><dt>Fly</dt><dd>Hover, sprint, dive, pull up late. Speed is how you travel and how you fight.</dd></div>
+      <div><dt>Build</dt><dd>Every suit starts on the bench. Choose what goes in, then live with what you left out.</dd></div>
+      <div><dt>Fight</dt><dd>Carry a battle from the street to the cloud line without ever touching the ground.</dd></div>
+      <div><dt>Answer</dt><dd>Money, power and a famous surname. People will ask what you did with them.</dd></div>
+    </dl>
+  </section>
+
+  <section class="shots" id="shots" hidden>
+    <h2>From the game</h2>
+    <div class="shots-row" tabindex="0" role="group" aria-label="Screenshots"></div>
+  </section>
+
+  <section class="street" id="street" data-pose>
+    <div class="street-in">
+      <h2>From here, it’s all up</h2>
+      <dl class="facts"></dl>
+      <div class="acts" data-links>
+        <button type="button" class="btn btn-main" data-fly>Fly the city</button>
+        <a class="btn" href="#top">Back above the cloud</a>
+      </div>
+    </div>
+    <footer><p id="legal"></p></footer>
+  </section>
+</main>
+
+<div class="cockpit" id="cockpit" hidden role="application" aria-label="Free flight. Steer with the mouse or arrow keys. Hold Shift for speed, Space to slow down, Escape to leave.">
+  <div class="aim" aria-hidden="true"></div>
+  <p class="keys" id="keys"></p>
+  <div class="gauges" aria-hidden="true">
+    <p><b id="g-alt">0</b><span>ft</span></p>
+    <p><b id="g-spd">0</b><span>mph</span></p>
+  </div>
+  <button type="button" class="btn boost" id="boost">Boost</button>
+  <button type="button" class="btn exit" id="exit">Land</button>
+</div>
+
+<dialog id="viewer"><div class="viewer-in"></div><button type="button" class="btn" id="viewer-close">Close</button></dialog>
+
+<script src="js/config.js"></script>
+<script src="js/world.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
