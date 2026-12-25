@@ -28,8 +28,8 @@ platforms, release date and legal line. Empty entries stay hidden on the page.
 | `js/world.js` | City, clouds, 3D title and flight. `POSES` sets the camera for each section |
 | `js/main.js` | Scrolling, sound and controls |
 
-Before going live, change `og:image` in `index.html` to a full address
-(`https://your-site/assets/img/share.jpg`) so link previews work everywhere.
+The site is set up for GitHub Pages at https://omergilboapc.github.io/MARVEL-S-IRON-MAN-LEGACY-OF-STARK-Game-Website/
+If it moves to another address, update `og:url` and `og:image` in `index.html`.
 
 ## Notes
 
